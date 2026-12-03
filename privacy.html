@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Tesslo Privacy Policy</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;color:#1F2A2C;line-height:1.6;background:#FCF9F2}
+h1,h2,h3{color:#3A6B6C} a{color:#C87D55} ul{padding-left:1.2rem}
+</style>
+</head>
+<body>
+<h1>Tesslo Privacy Policy</h1>
+<p>Tesslo is a local-first iOS app for modular playmat trial layouts, lay sessions, missing-tile restock checks, layout diffs, restoration walkthroughs, and a sandboxed vault. This policy explains what Tesslo stores, when permissions appear, and which feature paths touch your device data.</p>
+
+<h2>1. Who Controls the Data</h2>
+<p>Tesslo does not create an account server for your layouts. Records you create remain in the Tesslo app sandbox on your device unless you deliberately share an image or open an external legal page.</p>
+
+<h2>2. Data Stored on Device</h2>
+<ul>
+<li>Guide session flag showing whether you continued from the guide screen into the home shell.</li>
+<li>Tile type registry entries: label, role (center/edge/corner/obstacle), color note, orientation note, revision metadata.</li>
+<li>Trial grids: rows, columns, blocked cells, planned placements, draft/active/archived lifecycle.</li>
+<li>Lay sessions: cell-by-cell empty or seated state, orientation, zone tags, operation identifiers.</li>
+<li>Missing-tile entries: coordinate, planned type, reason (out of stock / held aside / unknown), open or resolved state.</li>
+<li>Optional field photos attached from camera or photo library, stored as local JPEG files under Application Support.</li>
+<li>Optional dictated field notes created after microphone and speech recognition permission.</li>
+<li>Vault credit balance for consumable StoreKit packs and local spend outcomes.</li>
+<li>UI preferences such as bookmarks, favorite reading-nook state, pinned diff board state, and checklist progress.</li>
+</ul>
+
+<h2>3. Complete Feature Paths and Permissions</h2>
+
+<h3>3.1 Guide Screen</h3>
+<p>Path: App launch → Guide. Actions: Continue to Tesslo; open Terms of Use; open Privacy Policy in an in-app WKWebView. No camera, microphone, photo library, speech, or notification permission is requested on this screen.</p>
+
+<h3>3.2 Home Shell and Notifications</h3>
+<p>Path: Guide → Continue → custom home shell (Explore / Layouts / Diff / Vault). On first appearance of home, Tesslo may show the system notification permission prompt. Tesslo does not set a notification center delegate and does not schedule local or remote notification campaigns. Allowing or denying notifications does not block layout work.</p>
+
+<h3>3.3 Explore</h3>
+<p>Path: Home → Explore. You can bookmark blueprints, adopt blueprint counts, cycle the 4×4 sandbox tile roles, save a draft grid, verify a layout (may spend 1 vault credit), favorite the reading nook, preview reference frames, and jump to Layouts or Diff. No runtime privacy permission is required for these actions.</p>
+
+<h3>3.4 Layouts — Tile Types, Grids, Lay Sessions</h3>
+<p>Path: Home → Layouts. You can add tile types, shrink trial grids after overflow checks, rotate planned cells, confirm lay sessions, open Missing Tile Check, compare in Diff, and manage room mood-board previews. These actions write only to the local vault database/files.</p>
+
+<h3>3.5 Layouts — Missing Tile Check</h3>
+<p>Path: Layouts → Missing Tile Check sheet. You select a coordinate card, choose a missing reason, register as missing, mark tile found/restock, or confirm restock and save a snapshot. Duplicate open missing entries for the same session coordinate update the existing record instead of creating a second open item.</p>
+
+<h3>3.6 Layouts — Camera, Photos, Dictation</h3>
+<p>Path: Layouts → Field Notes &amp; Media.</p>
+<ul>
+<li>Take Photo requests Camera only when tapped, then opens the system camera picker and can store a local JPEG linked to a grid/session.</li>
+<li>Choose Photos requests Photo Library only when tapped, then opens the system photo picker for a single image.</li>
+<li>Dictate requests Microphone and then Speech Recognition only when tapped, converts speech into editable text in the note field, and does not upload audio.</li>
+</ul>
+
+<h3>3.7 Diff</h3>
+<p>Path: Home → Diff. You compare baseline and latest lay sessions, toggle restoration checklist steps, preview compare frames, pin a walkthrough (may spend 1 vault credit), and open Missing Tile Check. Tesslo does not export raw JSON/CSV dumps of your vault from this screen.</p>
+
+<h3>3.8 Vault</h3>
+<p>Path: Home → Vault. You can review sandbox storage stats, run a local integrity check, share a mood-board image (not raw vault JSON), delete/reclaim an archived layout and return to Guide, open credit packs, open Privacy/Terms/Support in WKWebView, or Log Out back to Guide.</p>
+
+<h3>3.9 Credit Packs (In-App Purchase)</h3>
+<p>Path: Vault → Open Credit Packs → Buy on a tier. Purchases are consumable Apple StoreKit products. Apple processes payment. Tesslo records only the resulting credit balance and does not collect card numbers. There is no in-app restore-purchases control for these consumable packs.</p>
+
+<h2>4. Networking</h2>
+<p>Core layout work is offline. Network use is limited to loading StoreKit product information, completing purchases through Apple, and loading Privacy/Terms/Support pages when you open them. Tesslo does not include an analytics SDK or advertising tracker in the shipped A-side experience.</p>
+
+<h2>5. Sharing and Deletion</h2>
+<p>If you share a mood-board image through the system share sheet, the destination app receives only what you choose to share. Deleting archived layouts removes unreferenced local photos from the Tesslo sandbox. Copies already saved elsewhere are not recalled. Logging out returns you to the guide screen and clears the local session flag; it does not wipe your vault records unless you separately delete them.</p>
+
+<h2>6. Children</h2>
+<p>Tesslo is a household layout tool. Do not submit personal information about children through support email attachments unless necessary for a support case you initiate.</p>
+
+<h2>7. Contact</h2>
+<p>support@tesslo.app</p>
+</body>
+</html>
